@@ -19,6 +19,60 @@ Our long-term mission is to make it possible for every person to have one or
 more deeply personalized agents shaped by their values, habits, feedback, and
 experience.
 
+[Research](#research) · [Open-source projects](#open-source-projects) ·
+[Technical thesis](#the-technical-thesis) · [Start here](#start-here)
+
+## Research
+
+Three complementary arXiv preprints explore **how agents evolve, how they
+continue across runtimes, and how we evaluate their identity**:
+
+- **[Code Is the Body: Agent-Owned Software Bodies for Recursive Evolution
+  and Descent](https://arxiv.org/abs/2607.28691)** — inspectable, versioned
+  software bodies for human-governed evolution, independent descent, and
+  selective adaptation from parents and peers.
+  [PDF](https://arxiv.org/pdf/2607.28691) ·
+  [Genesis](https://github.com/our-ark/genesis) ·
+  [Enoch](https://github.com/our-ark/enoch) ·
+  [Reproducibility notes](../docs/papers/code-is-the-body.md)
+- **[Runtime-Independent Persistent Agents: Preserving Identity, Memory,
+  and Code Across Models, Harnesses, and Servers](https://arxiv.org/abs/2609.00546)**
+  — RIPA separates the persistent agent from its replaceable execution and
+  interaction bindings, with explicit continuity and authorized migration
+  contracts.
+  [PDF](https://arxiv.org/pdf/2609.00546) ·
+  [Enoch](https://github.com/our-ark/enoch) ·
+  [Muse integration](https://github.com/our-ark/enoch-muse-runtime)
+- **[Identity Is More Than Recall: A Benchmark for Persistent Identity in
+  Deployed AI Agents](https://arxiv.org/abs/2609.13637)** — PAI-Bench evaluates
+  identity recall, expression, and behavioral enactment as distinct properties,
+  including persistence, lineage, and governed updates.
+  [PDF](https://arxiv.org/pdf/2609.13637) ·
+  [PAI-Bench](https://github.com/our-ark/pai-bench) ·
+  [Reproducing the paper](https://github.com/our-ark/pai-bench/blob/main/docs/reproducing-paper.md)
+
+Each paper reports a bounded evaluation of specific software snapshots. Current
+repositories may include later work; use the corresponding paper's replication
+records when reproducing its results.
+
+## Open-Source Projects
+
+| Project | What to explore |
+| --- | --- |
+| [Enoch](https://github.com/our-ark/enoch) | Reference persistent-agent software body: private installed identity and memory, governed evolution, and runtime-independent continuity. |
+| [Genesis](https://github.com/our-ark/genesis) | Creation engine for independently versioned descendant bodies from trusted compatible ancestors, with lineage and inherited validation. |
+| [PAI-Bench](https://github.com/our-ark/pai-bench) | Provider-neutral identity benchmark, frozen public data, evaluation tooling, and paper-reproduction artifacts. |
+| [Ruth](https://github.com/our-ark/ruth) | Enoch-descended agent demonstrating the User–Agent–App Protocol (UAAP), with agent/app SDKs and a connected shopping prototype. |
+| [OneAgent](https://github.com/our-ark/oneagent) | Cross-application agent integration and demos, including a Telegram-connected travel workflow and a separate phone/web/desktop shopping prototype. |
+| [Enoch Muse Runtime](https://github.com/our-ark/enoch-muse-runtime) | Muse reasoning and chat adapters for Enoch through an asynchronous mailbox bridge, with RIPA migration research records. |
+
+All six code repositories above are public and licensed under Apache-2.0.
+See each repository for setup instructions, supported integrations, and current
+limitations. The travel and shopping demos use simulated scenarios, not real
+bookings or purchases.
+
+## Co-Evolution
+
 We believe the AI era introduces a new unit of capability:
 
 ```text
@@ -32,8 +86,6 @@ Not an agent replacing a human.
 A relationship that develops through shared work, memory, and experience.
 
 The human shapes the agent through purpose, judgment, values, and direction. The agent shapes the human by extending memory, context, execution, and reach. Over time, both become more capable—and each changes what the other can become.
-
-## Co-Evolution
 
 Co-evolution is not a feature or a final destination. It is a continuous loop:
 
@@ -81,40 +133,6 @@ creation.
 It does not give an agent unrestricted administrative or legal control; the
 human custodian retains possession and authority.
 
-## Research
-
-The overall persistent-agent architecture is introduced in:
-
-> Zhenyu Zhao and Roy Zhao. [**Runtime-Independent Persistent Agents:
-> Preserving Identity, Memory, and Code Across Models, Harnesses, and
-> Servers**](https://arxiv.org/abs/2609.00546). arXiv:2609.00546, 2026.
-
-[HTML](https://arxiv.org/html/2609.00546v1) ·
-[PDF](https://arxiv.org/pdf/2609.00546) ·
-[DOI](https://doi.org/10.48550/arXiv.2609.00546) ·
-[Reference implementation](https://github.com/our-ark/enoch)
-
-The paper defines the continuity-bearing substrate `P=(I,M,B)`, separates it
-from replaceable execution substrates and interaction surfaces, and specifies
-authorized migration semantics. Enoch is its public reference implementation.
-
-The software-body foundation was introduced in:
-
-> Roy Zhao and Zhenyu Zhao. [**Code Is the Body: Agent-Owned Software Bodies
-> for Recursive Evolution and Descent**](https://arxiv.org/abs/2607.28691).
-> arXiv:2607.28691, 2026.
-
-[HTML](https://arxiv.org/html/2607.28691v1) ·
-[PDF](https://arxiv.org/pdf/2607.28691) ·
-[DOI](https://doi.org/10.48550/arXiv.2607.28691) ·
-[Research and reproducibility notes](../docs/papers/code-is-the-body.md)
-
-The paper formalizes the software body, private state, replaceable reasoner,
-and human-custodian boundary, together with governed evolution, recursive
-descent, and selective transfer. Its evaluated snapshot is immutable; current
-Genesis and Enoch releases continue beyond the implementation described in the
-paper.
-
 ## What We Are Building
 
 ### Enoch
@@ -148,13 +166,6 @@ She can turn feedback and operational experience into tested, reviewable changes
 
 The goal is not one agent for everyone. It is many distinct human-agent relationships, each shaped by its own history, environment, work, and choices.
 
-## Open-Source Projects
-
-| Project | Role | Release |
-| --- | --- | --- |
-| [Genesis](https://github.com/our-ark/genesis) | Creates an independently versioned descendant body from a trusted compatible ancestor. | [Latest release](https://github.com/our-ark/genesis/releases/latest) |
-| [Enoch](https://github.com/our-ark/enoch) | Reference persistent-agent software body with governed evolution, inherited contracts, and fresh private state for installed instances and descendants. | [Latest release](https://github.com/our-ark/enoch/releases/latest) |
-
 ## AI Native
 
 AI Native is the direction in which the boundary between a human and their agent matters less than what the evolving system can understand, create, and accomplish together.
@@ -168,6 +179,12 @@ They become better partners through time.
 - [Runtime-Independent Persistent Agents](https://arxiv.org/abs/2609.00546): the overall architecture, continuity model, and migration semantics.
 - [Code Is the Body](../docs/papers/code-is-the-body.md): the software-body
   foundation, evaluated software snapshot, terminology, and reproduction steps.
+- [PAI-Bench](https://github.com/our-ark/pai-bench): evaluate persistent identity
+  and reproduce the *Identity Is More Than Recall* paper.
+- [Enoch on Muse](https://github.com/our-ark/enoch-muse-runtime): run an Enoch
+  instance in Muse's cloud environment and interact through its message bridge.
+- [Open-source projects](#open-source-projects): agents, creation tools,
+  cross-application demos, and runtime adapters.
 - [Manifesto](../docs/manifesto.md): our belief in human-agent co-evolution.
 - [World Model](../docs/world-model.md): the relationship across physical, digital, and cognitive worlds.
 - [From 100x Productivity to AI Native](../docs/100x_productivity.md): how a human-agent system expands both velocity and scale.
@@ -175,8 +192,9 @@ They become better partners through time.
 
 ## Status
 
-OurArk is an early-stage public research and open-source project. Genesis and
-Enoch are available under Apache-2.0; their interfaces and documentation will
-continue to evolve.
+OurArk is an early-stage public research and open-source project. The papers
+are available as arXiv preprints, and the code projects listed above are
+available under Apache-2.0. Interfaces, integrations, and documentation will
+continue to evolve; individual prototypes have different readiness levels.
 
 The broader builder habitat is not open for general onboarding yet.
