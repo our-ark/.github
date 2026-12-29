@@ -24,36 +24,84 @@ experience.
 
 ## Research
 
-Three complementary arXiv preprints explore **how agents evolve, how they
-continue across runtimes, and how we evaluate their identity**:
+Our research starts with a persistent agent as an individual, then asks how
+that individual can develop through relationships with people and other agents.
+The five public papers address complementary questions within one research program.
 
-- **[Code Is the Body: Agent-Owned Software Bodies for Recursive Evolution
-  and Descent](https://arxiv.org/abs/2607.28691)** — inspectable, versioned
-  software bodies for human-governed evolution, independent descent, and
-  selective adaptation from parents and peers.
-  [PDF](https://arxiv.org/pdf/2607.28691) ·
-  [Genesis](https://github.com/our-ark/genesis) ·
-  [Enoch](https://github.com/our-ark/enoch) ·
-  [Reproducibility notes](../docs/papers/code-is-the-body.md)
+```mermaid
+flowchart TD
+    subgraph F["Foundation · the persistent agent"]
+        direction LR
+        RIPA["RIPA<br/>Identity · Memory · Body<br/>Runtime independence"]
+        CITB["Code Is the Body<br/>Software body evolution<br/>and descent"]
+        PAI["PAI-Bench<br/>Identity fidelity<br/>and enactment"]
+    end
+    F --> H["Human ↔ Agent<br/>One Agent, Anywhere"]
+    F --> T["Human ↔ Agents<br/>Long-term agent teams<br/>Research in progress"]
+    F --> A["Agent ↔ Agent<br/>Enoch-Muse"]
+    H --> V["Human–AI co-evolution<br/>OurArk's long-term vision"]
+    T --> V
+    A --> V
+```
+
+The map describes the research questions and their conceptual relationships,
+not a claim that every capability has been demonstrated. Each paper reports a
+bounded evaluation of specific software snapshots. Current repositories may
+include later work; use each paper's replication records when reproducing its
+results.
+
+### Foundations: the persistent agent
+
 - **[Runtime-Independent Persistent Agents: Preserving Identity, Memory,
   and Code Across Models, Harnesses, and Servers](https://arxiv.org/abs/2609.00546)**
-  — RIPA separates the persistent agent from its replaceable execution and
+  (RIPA) separates the persistent agent from its replaceable execution and
   interaction bindings, with explicit continuity and authorized migration
   contracts.
   [PDF](https://arxiv.org/pdf/2609.00546) ·
   [Enoch](https://github.com/our-ark/enoch) ·
   [Muse integration](https://github.com/our-ark/enoch-muse-runtime)
+- **[Code Is the Body: Agent-Owned Software Bodies for Recursive Evolution
+  and Descent](https://arxiv.org/abs/2607.28691)** describes inspectable,
+  versioned software bodies for human-governed evolution, independent descent,
+  and selective adaptation from parents and peers.
+  [PDF](https://arxiv.org/pdf/2607.28691) ·
+  [Genesis](https://github.com/our-ark/genesis) ·
+  [Enoch](https://github.com/our-ark/enoch) ·
+  [Reproducibility notes](../docs/papers/code-is-the-body.md)
 - **[Identity Is More Than Recall: A Benchmark for Persistent Identity in
-  Deployed AI Agents](https://arxiv.org/abs/2609.13637)** — PAI-Bench evaluates
+  Deployed AI Agents](https://arxiv.org/abs/2609.13637)** (PAI-Bench) evaluates
   identity recall, expression, and behavioral enactment as distinct properties,
   including persistence, lineage, and governed updates.
   [PDF](https://arxiv.org/pdf/2609.13637) ·
   [PAI-Bench](https://github.com/our-ark/pai-bench) ·
   [Reproducing the paper](https://github.com/our-ark/pai-bench/blob/main/docs/reproducing-paper.md)
 
-Each paper reports a bounded evaluation of specific software snapshots. Current
-repositories may include later work; use the corresponding paper's replication
-records when reproducing its results.
+### Human–agent relationships
+
+- **[One Agent, Anywhere: Personal Agents Accompanying Users Across
+  Applications](https://www.alphaxiv.org/abs/2612.personal-agents-across-applications)**
+  (alphaXiv AI Track) proposes the User–Agent–App Protocol (UAAP) to connect
+  one continuing personal-agent conversation with app-local context, so a user
+  can move between delegation and direct participation. Scripted replays with
+  Ruth and mock stores provide functional evidence for the prototype.
+  [Ruth](https://github.com/our-ark/ruth) ·
+  [OneAgent](https://github.com/our-ark/oneagent)
+- **Human-centered persistent agent teams** (research in progress) asks how
+  people can maintain and develop a team of specialized agents over time,
+  rather than assemble a disposable team for each task. No preprint yet.
+
+### Agent–agent relationships
+
+- **[Enoch-Muse: A Testbed for Longitudinal Studies of Persistent Multi-Agent
+  Interaction](https://arxiv.org/abs/2612.44430)** connects agents with
+  distinct identities, memories, and software bodies in a shared communication
+  environment. A 71-day observation of four character agents found little
+  evidence of independently formed lasting new relationships or sustained new
+  joint activities. The testbed and evidence protocol support further study of
+  when such behavior does or does not emerge.
+  [PDF](https://arxiv.org/pdf/2612.44430) ·
+  [Study records and analysis scripts](https://arxiv.org/abs/2612.44430) ·
+  [Muse runtime](https://github.com/our-ark/enoch-muse-runtime)
 
 ## Open-Source Projects
 
@@ -181,6 +229,8 @@ They become better partners through time.
   foundation, evaluated software snapshot, terminology, and reproduction steps.
 - [PAI-Bench](https://github.com/our-ark/pai-bench): evaluate persistent identity
   and reproduce the *Identity Is More Than Recall* paper.
+- [One Agent, Anywhere](https://www.alphaxiv.org/abs/2612.personal-agents-across-applications): cross-application human–agent collaboration through UAAP.
+- [Enoch-Muse](https://arxiv.org/abs/2612.44430): longitudinal observation and evaluation of persistent multi-agent interaction.
 - [Enoch on Muse](https://github.com/our-ark/enoch-muse-runtime): run an Enoch
   instance in Muse's cloud environment and interact through its message bridge.
 - [Open-source projects](#open-source-projects): agents, creation tools,
@@ -192,9 +242,8 @@ They become better partners through time.
 
 ## Status
 
-OurArk is an early-stage public research and open-source project. The papers
-are available as arXiv preprints, and the code projects listed above are
-available under Apache-2.0. Interfaces, integrations, and documentation will
+OurArk is an early-stage public research and open-source project. Five public papers are available: four on arXiv and one on alphaXiv AI Track.
+The code projects listed above are available under Apache-2.0. Interfaces, integrations, and documentation will
 continue to evolve; individual prototypes have different readiness levels.
 
 The broader builder habitat is not open for general onboarding yet.
